@@ -1,0 +1,15 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "title": "Пример поста",
+      "content": "Это содержимое поста.",
+      "author": {
+        "id": 1,
+        "name": "Margo"
+      },
+      "createdAt": "2025-10-01T00:00:00Z",
+      "published": true
+    }
+  ]
+}
